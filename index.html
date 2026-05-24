@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSV Invoice Comparator</title>
+</head>
+<body>
+    <h1>CSV Invoice Comparator</h1>
+
+    <p>Select two CSV invoice files to compare:</p>
+
+    <input type="file" id="file1" accept=".csv">
+    <br><br>
+    <input type="file" id="file2" accept=".csv">
+    <br><br>
+
+    <button onclick="compareCSV()">Compare</button>
+
+    <h2>Added Rows (in File 2 but not File 1)</h2>
+    <pre id="added"></pre>
+
+    <h2>Removed Rows (in File 1 but not File 2)</h2>
+    <pre id="removed"></pre>
+
+    <script src="script.js"></script>
+</body>
+</html>
